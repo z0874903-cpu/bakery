@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horno &amp; Miga | Artisan Bakery &amp; Empanada House</title>
+  <meta name="description" content="Horno &amp; Miga is an artisan bakery baking sourdough, French breads, hand-folded empanadas, gelato and desserts fresh every morning. Visit us or order wholesale.">
+  <meta name="keywords" content="artisan bakery, empanadas, sourdough bread, gelato, wholesale bakery, patisserie">
+  <meta name="author" content="Horno & Miga Bakery">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Horno & Miga | Artisan Bakery & Empanada House">
+  <meta property="og:description" content="Handcrafted breads, hand-folded empanadas, gelato and desserts, baked fresh every morning.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://www.hornoymiga.com/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Horno & Miga | Artisan Bakery & Empanada House">
+  <meta name="twitter:description" content="Handcrafted breads, hand-folded empanadas, gelato and desserts, baked fresh every morning.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80">
+
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Schema.org Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Horno & Miga",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80",
+    "@id": "https://www.hornoymiga.com/",
+    "url": "https://www.hornoymiga.com/",
+    "telephone": "+1-555-234-5678",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "214 Miller Street",
+      "addressLocality": "Riverside",
+      "addressRegion": "CA",
+      "postalCode": "92501",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "16:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loading animation -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="header">
+    <nav class="navbar" aria-label="Primary">
+      <a href="#hero" class="logo" aria-label="Horno & Miga home">
+        <span class="logo-mark" aria-hidden="true">✺</span>
+        <span class="logo-text">Horno<em>&amp;</em>Miga</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Bakery Menu</a></li>
+        <li><a href="#wholesale" class="nav-link">Wholesale</a></li>
+        <li><a href="#hours" class="nav-link">Hours</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80"
+             alt="Warm loaves of freshly baked sourdough bread cooling on a wooden board"
+             class="hero-img" fetchpriority="high">
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content reveal-up">
+        <p class="eyebrow">Riverside's Ovens Since 1994</p>
+        <h1>Freshly Baked<br>Every Morning</h1>
+        <p class="hero-sub">Handcrafted breads, artisan pastries, authentic empanadas, premium desserts, and fresh ingredients made with passion.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">View Menu</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal-up">
+          <img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?auto=format&fit=crop&w=900&q=80"
+               alt="Baker's hands folding dough on a floured wooden counter" loading="lazy" width="900" height="1100">
+          <div class="about-media-badge">
+            <span class="badge-num">30</span>
+            <span class="badge-label">Years of<br>Craft</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal-up">
+          <p class="eyebrow">Our Story</p>
+          <h2>Two Ovens, One Family, No Shortcuts</h2>
+          <p>Horno &amp; Miga began in 1994 with a single wood-fired oven and a family recipe box carried across an ocean. What started as early-morning bread for neighbors turned into a bakery known for two things at once: European-style sourdough and hand-folded empanadas &mdash; a combination our founder refused to choose between.</p>
+          <p>Every dough is mixed before sunrise. Every empanada is folded by hand, one crimp at a time, the same way it was taught at her mother's kitchen table. We still weigh our flour in kilograms and proof our loaves on linen, because tradition, done properly, doesn't need modernizing.</p>
+
+          <ul class="about-points">
+            <li><strong>Fresh Ingredients</strong> — Local flour, butter, and produce, sourced weekly.</li>
+            <li><strong>Traditional Recipes</strong> — Family methods, unchanged in three decades.</li>
+            <li><strong>Handmade Daily</strong> — Nothing frozen, nothing pre-made, nothing rushed.</li>
+            <li><strong>Community First</strong> — A neighborhood table before it was ever a business.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow">Bakery Menu</p>
+          <h2>Baked This Morning</h2>
+          <p class="section-sub">Five counters, one oven schedule. Everything below left the oven before the doors opened.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" role="tab" aria-selected="true" data-target="empanadas">Empanadas</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="bread">Bread</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="desserts">Desserts</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="gelato">Gelato &amp; Sorbet</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-target="pantry">Flour &amp; Yeast</button>
+        </div>
+
+        <!-- Empanadas -->
+        <div class="menu-panel active" id="empanadas" role="tabpanel">
+          <div class="menu-grid">
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1625938144755-652e08e359b7?auto=format&fit=crop&w=500&q=80" alt="Golden baked beef empanada with crimped edge" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Beef Empanada</h3>
+                <p>Slow-braised beef, onion, egg, and green olive, folded in a butter-laminated crust.</p>
+                <span class="price">$4.25</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=500&q=80" alt="Baked chicken empanada on a wooden board" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Chicken Empanada</h3>
+                <p>Shredded chicken thigh, roasted peppers, and cumin, baked until golden.</p>
+                <span class="price">$4.25</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=80" alt="Spinach and cheese empanadas fresh from the oven" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Spinach &amp; Cheese</h3>
+                <p>Wilted spinach, nutmeg, and aged mozzarella in a hand-crimped shell.</p>
+                <span class="price">$4.00</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=500&q=80" alt="Ham and cheese empanadas stacked on a plate" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Ham &amp; Cheese</h3>
+                <p>Smoked ham and melting gruyère, a bakery favorite since day one.</p>
+                <span class="price">$4.00</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1626082927389-6cd097cee6a6?auto=format&fit=crop&w=500&q=80" alt="Vegetable empanadas with a golden baked crust" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Vegetable</h3>
+                <p>Sweet corn, potato, and roasted squash, a light seasonal filling.</p>
+                <span class="price">$3.75</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Bread -->
+        <div class="menu-panel" id="bread" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1585478259715-4d3a5f3ee0dd?auto=format&fit=crop&w=500&q=80" alt="Sliced sourdough loaf showing an open crumb" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Sourdough</h3>
+                <p>72-hour cold ferment, hand-scored, baked in a stone-deck oven.</p>
+                <span class="price">$8.50</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=500&q=80" alt="Row of French baguettes with a crisp crust" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>French Baguette</h3>
+                <p>Thin crust, open crumb, baked twice daily so it's never more than hours old.</p>
+                <span class="price">$4.50</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=500&q=80" alt="Whole wheat loaf sliced on a cutting board" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Whole Wheat</h3>
+                <p>Stone-milled wheat, honey, and a touch of rye for depth.</p>
+                <span class="price">$6.75</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1595378449953-19a674a1b6a5?auto=format&fit=crop&w=500&q=80" alt="Multigrain bread topped with seeds" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Multigrain</h3>
+                <p>Oats, flax, sunflower, and sesame folded through a soft country crumb.</p>
+                <span class="price">$7.25</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" alt="Golden brioche loaf with a shiny egg wash crust" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Brioche</h3>
+                <p>Butter-rich and pillowy, laminated the traditional French way.</p>
+                <span class="price">$7.95</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1583302355625-c7c8b6d9a5f5?auto=format&fit=crop&w=500&q=80" alt="Basket of soft dinner rolls" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Dinner Rolls</h3>
+                <p>Soft, buttery, pull-apart rolls, sold warm by the dozen.</p>
+                <span class="price">$6.00 / dozen</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-panel" id="desserts" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Slice of rich chocolate cake" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Chocolate Cake</h3>
+                <p>Dark cocoa sponge, whipped ganache, and a glossy mirror glaze.</p>
+                <span class="price">$6.95 / slice</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=500&q=80" alt="Creamy baked cheesecake slice" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Cheesecake</h3>
+                <p>Slow-baked New York style, on a brown-butter biscuit base.</p>
+                <span class="price">$6.50 / slice</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" alt="Fudgy brownie squares dusted with cocoa" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Brownies</h3>
+                <p>Dense, fudgy, and finished with Maldon salt.</p>
+                <span class="price">$3.95</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=500&q=80" alt="Plate of freshly baked cookies" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Cookies</h3>
+                <p>Rotating daily: brown butter chocolate chip, oat, and almond.</p>
+                <span class="price">$2.75</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=500&q=80" alt="Classic tiramisu dusted with cocoa powder" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Tiramisu</h3>
+                <p>Espresso-soaked ladyfingers and mascarpone cream, layered to order.</p>
+                <span class="price">$7.25</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=500&q=80" alt="Fruit tart topped with fresh berries" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Fruit Tart</h3>
+                <p>Vanilla pastry cream, shortcrust, topped with seasonal fruit.</p>
+                <span class="price">$6.25</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Gelato -->
+        <div class="menu-panel" id="gelato" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=500&q=80" alt="Scoops of vanilla bean gelato" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Vanilla Bean Gelato</h3>
+                <p>Madagascar vanilla, churned fresh in-house daily.</p>
+                <span class="price">$4.50</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=500&q=80" alt="Rich chocolate gelato scoops" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Chocolate Gelato</h3>
+                <p>Dark cocoa, deep and dense, low overrun for a true Italian texture.</p>
+                <span class="price">$4.50</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=500&q=80" alt="Pistachio gelato with crushed nut topping" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Pistachio Gelato</h3>
+                <p>Sicilian pistachio paste, subtly salted.</p>
+                <span class="price">$4.95</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=500&q=80" alt="Pink strawberry gelato scoops" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Strawberry Gelato</h3>
+                <p>Made with local strawberries at peak season.</p>
+                <span class="price">$4.50</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=500&q=80" alt="Bright mango sorbet in a bowl" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Mango Sorbet</h3>
+                <p>Dairy-free, made from ripe mango purée.</p>
+                <span class="price">$4.25</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=500&q=80" alt="Lemon sorbet garnished with mint" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Lemon Sorbet</h3>
+                <p>Sharp, bright, and refreshing — a palate cleanser in a cup.</p>
+                <span class="price">$4.25</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Flour & Yeast -->
+        <div class="menu-panel" id="pantry" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" alt="Bag of premium bread flour" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Premium Bread Flour</h3>
+                <p>High-protein milling flour, the same we use in our own ovens.</p>
+                <span class="price">$5.50 / 2kg</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1595378449953-19a674a1b6a5?auto=format&fit=crop&w=500&q=80" alt="Bag of stone-milled whole wheat flour" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Whole Wheat Flour</h3>
+                <p>Stone-milled, unbleached, and additive-free.</p>
+                <span class="price">$6.00 / 2kg</span>
+              </div>
+            </article>
+            <article class="menu-card reveal-up">
+              <img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?auto=format&fit=crop&w=500&q=80" alt="Packet of fresh baker's yeast" loading="lazy" width="500" height="360">
+              <div class="menu-card-body">
+                <h3>Fresh Yeast Packs</h3>
+                <p>Cake yeast, portioned and refrigerated the day it's cut.</p>
+                <span class="price">$2.25 / pack</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ WHOLESALE ============ -->
+    <section class="wholesale section" id="wholesale">
+      <div class="container wholesale-grid">
+        <div class="wholesale-copy reveal-up">
+          <p class="eyebrow">For Cafés, Restaurants &amp; Retailers</p>
+          <h2>Wholesale &amp; Custom Orders</h2>
+          <p>We supply cafés, restaurants, hotels, and independent grocers across the region with the same bread and pastry that leaves our own counter every morning — sized, packed, and scheduled for foodservice.</p>
+
+          <div class="wholesale-facts">
+            <div class="fact"><span class="fact-label">Minimum Order</span><span class="fact-value">$150 per delivery</span></div>
+            <div class="fact"><span class="fact-label">Bulk Pricing</span><span class="fact-value">Tiered discounts from 20+ units</span></div>
+            <div class="fact"><span class="fact-label">Delivery</span><span class="fact-value">Local routes, Tue–Sat, 5–7am</span></div>
+            <div class="fact"><span class="fact-label">Custom Orders</span><span class="fact-value">Private labeling &amp; bespoke recipes on request</span></div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Request Wholesale Pricing</a>
+        </div>
+
+        <div class="wholesale-products reveal-up">
+          <h3>Available Wholesale</h3>
+          <ul class="chip-list">
+            <li>Artisan Bread</li>
+            <li>Pastries</li>
+            <li>Cakes</li>
+            <li>Frozen Empanadas</li>
+            <li>Gelato</li>
+            <li>Dessert Trays</li>
+          </ul>
+          <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=700&q=80" alt="Crates of bread ready for wholesale delivery" loading="lazy" width="700" height="500">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOURS ============ -->
+    <section class="hours section" id="hours">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow">Visit Us</p>
+          <h2>Open Hours</h2>
+        </div>
+
+        <div class="hours-card reveal-up" id="hours-card">
+          <div class="hours-row" data-days="1,2,3,4,5">
+            <span class="hours-day">Monday – Friday</span>
+            <span class="hours-time">6:00 AM – 7:00 PM</span>
+          </div>
+          <div class="hours-row" data-days="6">
+            <span class="hours-day">Saturday</span>
+            <span class="hours-time">7:00 AM – 6:00 PM</span>
+          </div>
+          <div class="hours-row" data-days="0">
+            <span class="hours-day">Sunday</span>
+            <span class="hours-time">8:00 AM – 4:00 PM</span>
+          </div>
+          <p class="hours-today" id="hours-today"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow">Appreciation</p>
+          <h2>What Our Neighbors Say</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <figure class="testimonial-card reveal-up">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Absolutely the best artisan bread in town. The sourdough alone is worth the drive.</blockquote>
+            <figcaption>— Maria Delgado</figcaption>
+          </figure>
+          <figure class="testimonial-card reveal-up">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>The empanadas are incredible — better than the ones I grew up eating back home.</blockquote>
+            <figcaption>— Javier Ortiz</figcaption>
+          </figure>
+          <figure class="testimonial-card reveal-up">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Everything tastes homemade, because it is. You can taste the difference immediately.</blockquote>
+            <figcaption>— Priya Shah</figcaption>
+          </figure>
+          <figure class="testimonial-card reveal-up">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Our go-to for every birthday cake. Never once been disappointed.</blockquote>
+            <figcaption>— Tom Whitfield</figcaption>
+          </figure>
+          <figure class="testimonial-card reveal-up">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>They supply our café's pastry case wholesale — consistent, on time, always fresh.</blockquote>
+            <figcaption>— Elena Novak, Café Marchetti</figcaption>
+          </figure>
+          <figure class="testimonial-card reveal-up">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>The gelato rivals anything I've had in Italy. A genuine neighborhood treasure.</blockquote>
+            <figcaption>— Daniel Reyes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow">Gallery</p>
+          <h2>From Our Ovens</h2>
+        </div>
+
+        <div class="masonry">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Fresh bread loaves cooling" loading="lazy" width="600" height="750">
+          <img src="https://images.unsplash.com/photo-1555507036-ab794f4afe5c?auto=format&fit=crop&w=600&q=80" alt="Golden croissants on a tray" loading="lazy" width="600" height="450">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Slice of layered dessert cake" loading="lazy" width="600" height="750">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=600&q=80" alt="Assorted fresh cookies" loading="lazy" width="600" height="450">
+          <img src="https://images.unsplash.com/photo-1625938144755-652e08e359b7?auto=format&fit=crop&w=600&q=80" alt="Golden baked empanadas" loading="lazy" width="600" height="750">
+          <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=600&q=80" alt="Scoops of gelato in a case" loading="lazy" width="600" height="450">
+          <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=600&q=80" alt="Bakery interior with wooden shelving" loading="lazy" width="600" height="750">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Cup of coffee beside pastries" loading="lazy" width="600" height="450">
+          <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=600&q=80" alt="Layered cake on display stand" loading="lazy" width="600" height="750">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal-up">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Visit, Call, or Write</h2>
+
+          <ul class="contact-list">
+            <li><strong>Address</strong><span>214 Miller Street, Riverside, CA 92501</span></li>
+            <li><strong>Phone</strong><span><a href="tel:+15552345678">+1 (555) 234-5678</a></span></li>
+            <li><strong>Email</strong><span><a href="mailto:hello@hornoymiga.com">hello@hornoymiga.com</a></span></li>
+            <li><strong>Hours</strong><span>Mon–Fri 6am–7pm · Sat 7am–6pm · Sun 8am–4pm</span></li>
+          </ul>
+
+          <div class="map-placeholder" role="img" aria-label="Map showing Horno & Miga bakery location on Miller Street, Riverside">
+            <span>Map — 214 Miller Street, Riverside</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-up" id="contact-form" novalidate>
+          <h3>Send Us a Message</h3>
+
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required autocomplete="name">
+
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required autocomplete="email">
+
+          <label for="cf-phone">Phone</label>
+          <input type="tel" id="cf-phone" name="phone" autocomplete="tel">
+
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-mark" aria-hidden="true">✺</span>
+          <span class="logo-text">Horno<em>&amp;</em>Miga</span>
+        </a>
+        <p>Baked fresh, folded by hand, since 1994.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2C16.5 3.1 15.4 3 14.2 3c-2.6 0-4.4 1.6-4.4 4.4v2.4H7v3.2h2.8v8h3.7z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2.2c2.7 0 3 0 4 .1 1 .1 1.7.2 2.3.5.6.2 1.1.6 1.6 1.1.5.5.8 1 1.1 1.6.2.6.4 1.3.5 2.3.1 1 .1 1.3.1 4s0 3-.1 4c-.1 1-.2 1.7-.5 2.3-.2.6-.6 1.1-1.1 1.6-.5.5-1 .8-1.6 1.1-.6.2-1.3.4-2.3.5-1 .1-1.3.1-4 .1s-3 0-4-.1c-1-.1-1.7-.2-2.3-.5a4.4 4.4 0 0 1-1.6-1.1 4.4 4.4 0 0 1-1.1-1.6c-.2-.6-.4-1.3-.5-2.3-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-1 .2-1.7.5-2.3.2-.6.6-1.1 1.1-1.6.5-.5 1-.8 1.6-1.1.6-.2 1.3-.4 2.3-.5 1-.1 1.3-.1 4-.1zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2a8.1 8.1 0 0 1-4.2-1.2l-.3-.2-3 1 1-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Bakery Menu</a></li>
+          <li><a href="#wholesale">Wholesale</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-hours">
+        <h4>Business Hours</h4>
+        <p>Mon – Fri: 6:00 AM – 7:00 PM</p>
+        <p>Saturday: 7:00 AM – 6:00 PM</p>
+        <p>Sunday: 8:00 AM – 4:00 PM</p>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Weekly specials, straight from the oven.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="nl-email" class="visually-hidden">Email address</label>
+          <input type="email" id="nl-email" placeholder="Your email" required>
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Horno &amp; Miga Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
